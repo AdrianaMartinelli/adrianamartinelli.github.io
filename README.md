@@ -1,2 +1,7 @@
-# Portfólio Adriana Martinelli
-Abra index.html no navegador. Para publicar, crie um repositório público chamado SEU-USUARIO.github.io, envie index.html e configure Settings > Pages > Deploy from a branch > main > / (root). Substitua as iniciais AM por sua foto se desejar. Edite a lista projects no HTML para inserir links e atualizar status. A tradução EN é parcial: menu e detalhes de trajetória ainda precisam ser traduzidos. Nenhum repositório foi criado automaticamente.
+# Adriana Martinelli | Portfolio
+
+Site profissional em HTML, CSS e JavaScript, hospedado no GitHub Pages.
+
+[Visitar portfólio](https://adrianamartinelli.github.io/)
+
+Projetos práticos são identificados pelo estágio de desenvolvimento.
